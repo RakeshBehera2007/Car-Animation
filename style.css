@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.hero{
+       height: 100vh;
+       width: 100%;
+       background-image:url(sky.jpg) ;
+       background-size: cover;
+       background-position: center;
+       position: relative;
+       overflow: hidden;
+   }
+.highway{
+   height: 200px;
+   width: 1000%;
+   display: block;
+   background-image: url(road.jpg);
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   right: 0;
+   background-repeat: repeat-x;
+   z-index: 1;
+   animation:highway 0.5s linear infinite ;
+   -webkit-animation:highway 0.5s linear infinite ;
+}
+.city{
+    height: 250px;
+    width: 1000%;
+    display: block;
+    background-image: url(city.png);
+    position: absolute;
+    bottom: 200px;
+    left: 0;
+    right: 0;
+    background-repeat: repeat-x;
+    z-index: 1;
+    animation:city 2.0s linear infinite ;
+    -webkit-animation:city 2.0s linear infinite ;
+}
+.car{
+    width: 400px;
+    left: 50%;
+    bottom: 100px;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+    position: absolute;
+    z-index: 2;
+
+}
+.car img{
+    width: 100%;
+    animation: car 1s linear infinite;
+    -webkit-animation: car 1s linear infinite;
+}
+.wheel{
+    left: 50%;
+    bottom: 178px;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+    position: absolute;
+    z-index: 2;
+}
+.wheel img{
+    width: 72px;
+    height: 72px;
+    animation: wheel 1s linear infinite;
+    -webkit-animation: wheel 1s linear infinite;
+}
+.front{
+    left: 80px;
+    position: absolute;
+}
+.back{
+    left: -165px;
+    position: absolute;
+}
+@keyframes highway{
+    100%{
+        transform: translateX(-3400px);
+        -webkit-transform: translateX(-3400px);
+        -moz-transform: translateX(-3400px);
+        -ms-transform: translateX(-3400px);
+        -o-transform: translateX(-3400px);
+}
+}
+
+@keyframes city{
+    100%{
+        transform: translateX(-1400px);
+        
+}
+}
+@keyframes car{
+    100%{
+           transform: translateY(1px);
+           -webkit-transform: translateY(1px);
+           -moz-transform: translateY(1px);
+           -ms-transform: translateY(1px);
+           -o-transform: translateY(1px);
+}
+    50%{
+            transform: translateY(1px);
+            -webkit-transform: translateY(1px);
+            -moz-transform: translateY(1px);
+            -ms-transform: translateY(1px);
+            -o-transform: translateY(1px);
+}      
+    0%{
+        transform: translateY(-1px);
+        -webkit-transform: translateY(-1px);
+        -moz-transform: translateY(-1px);
+        -ms-transform: translateY(-1px);
+        -o-transform: translateY(-1px);
+}
+}
+
+@keyframes wheel{
+   100%{
+    transform:rotate(360deg)   ;
+    -webkit-transform:rotate(360deg)   ;
+    -moz-transform:rotate(360deg)   ;
+    -ms-transform:rotate(360deg)   ;
+    -o-transform:rotate(360deg)   ;
+} 
+}
